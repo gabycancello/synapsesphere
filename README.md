@@ -16,9 +16,13 @@ A plataforma simula um ambiente de conexão entre indivíduos de diferentes áre
 Este projeto não representa um produto final.
 <br>
 Ele existe como:
+<br>
+
 - Experiência narrativa interativa
 - Exercício de design conceitual
 - Expansão do universo ficcional
+
+---
 <br>
 <br>
 
