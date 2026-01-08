@@ -1,0 +1,179 @@
+:root {
+  --azul-escuro: #2dcc85;
+  --azul-claro: #33FF99;
+  --gradiente-fundo: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro));
+  --sombra-branca: 0 0 15px rgba(255, 255, 255, 0.4);
+  --texto-principal: #ffffff;
+  --texto-secundario: #f0f0f0;
+  --borda-clara: #ffffff;
+  --fundo-form: rgba(255, 255, 255, 0.1);
+  --box-radius: 12px;
+  --tempo-transicao: 0.3s;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Verdana', sans-serif;
+}
+
+html, body {
+  height: 100lvh;
+  background: var(--gradiente-fundo);
+  color: var(--texto-principal);
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+/* === Animations === */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+/* === Header === */
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 2px solid var(--borda-clara);
+  box-shadow: var(--sombra-branca);
+  background-color: rgba(255,255,255,0.05);
+  animation: fadeInUp 0.8s ease-out;
+}
+
+header h1 {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  margin-bottom: 0.5rem;
+  text-shadow: 1px 1px 2px #00000040;
+}
+
+nav a {
+  color: var(--texto-secundario);
+  text-decoration: none;
+  margin: 0 0.5rem;
+  font-weight: bold;
+  transition: color var(--tempo-transicao), text-shadow var(--tempo-transicao);
+}
+
+nav a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 5px #fff;
+}
+
+/* === Main e Seções === */
+main {
+  flex: 1;
+  padding: 2rem clamp(1rem, 5vw, 4rem);
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+section {
+  background-color: var(--fundo-form);
+  padding: 1.5rem;
+  border: 2px solid var(--borda-clara);
+  border-radius: var(--box-radius);
+  box-shadow: var(--sombra-branca);
+  transition: transform var(--tempo-transicao), box-shadow var(--tempo-transicao);
+  animation: fadeInUp 0.6s ease-out;
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(255,255,255,0.5);
+}
+
+/* === Headings e Texto === */
+h2 {
+  font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+p, li, label, input, textarea {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  line-height: 1.6;
+  color: var(--texto-principal);
+}
+
+/* === Lista de Tópicos === */
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li a {
+  display: block;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid var(--borda-clara);
+  border-radius: var(--box-radius);
+  background-color: rgba(255,255,255,0.05);
+  text-decoration: none;
+  color: var(--texto-secundario);
+  transition: background var(--tempo-transicao), transform var(--tempo-transicao), box-shadow var(--tempo-transicao);
+}
+
+ul li a:hover {
+  background-color: rgba(255,255,255,0.15);
+  transform: scale(1.02);
+  box-shadow: 0 0 8px rgba(255,255,255,0.6);
+}
+
+/* === Form Inputs === */
+form input[type="text"],
+form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--borda-clara);
+  border-radius: var(--box-radius);
+  background-color: rgba(255,255,255,0.08);
+  color: #fff;
+  resize: vertical;
+  transition: box-shadow var(--tempo-transicao);
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: 0 0 10px #ffffff80;
+}
+
+/* === Botões === */
+button {
+  padding: 0.75rem 1.25rem;
+  background-color: #ffffff;
+  color: var(--azul-escuro);
+  font-weight: bold;
+  border: none;
+  border-radius: var(--box-radius);
+  cursor: pointer;
+  transition: background-color var(--tempo-transicao), transform var(--tempo-transicao), box-shadow var(--tempo-transicao);
+}
+
+button:hover {
+  background-color: var(--texto-secundario);
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #ffffff70;
+  animation: pulse 1s infinite;
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  padding: 1rem;
+  border-top: 1px solid var(--borda-clara);
+  background-color: rgba(255,255,255,0.04);
+  font-size: 0.9rem;
+  color: var(--texto-secundario);
+  text-shadow: 1px 1px 1px white;
+}

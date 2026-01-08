@@ -1,0 +1,474 @@
+/* === RESET === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* === VARIÁVEIS === */
+:root {
+  --azul-escuro: #0074E4;
+  --azul-claro: #00FFFF;
+  --verde: #33FF99;
+  --texto: white;
+  --sombra: rgba(255, 255, 255, 0.6);
+
+  /* Categorias */
+  --cor-tecnologia: #00BFFF;
+  --cor-medicina: #00FF7F;
+  --cor-arte: #DA70D6;
+  --cor-esportes: #FFA500;
+}
+
+/* === BODY === */
+body {
+  font-family: Verdana, sans-serif;
+  background-color: var(--azul-escuro);
+  color: var(--texto);
+  text-align: center;
+}
+
+/* === HEADER === */
+header {
+  background: linear-gradient(to right, var(--azul-escuro), var(--azul-claro));
+  padding: 10px;
+  font-size: 24px;
+  border-bottom: 3px solid var(--verde);
+}
+
+/* === LAYOUT === */
+main.layout {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+}
+
+/* === SIDEBAR ESQUERDA === */
+.sidebar {
+  width: 220px;
+  position: fixed;
+  left: 10px;
+  top: 100px;
+  flex-direction: column;
+  gap: 60px; /* Deixa o 'Explorar' bem mais abaixo do bloco de perfil */
+  overflow-y: auto;
+}
+
+.sidebar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: var(--azul-escuro);
+  border-radius: 10px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* === PERFIL === */
+#perfil-usuario {
+  padding: 20px;
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro));
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+}
+
+#foto-perfil {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-bottom: 18px;
+}
+
+#nome-usuario {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+#especialidade-usuario {
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+#badges {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+#badges h4 {
+  margin: 0;
+}
+
+.badge {
+  background: #8000FF;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+#editar-perfil {
+  padding: 6px 12px;
+  border: none;
+  background: var(--verde);
+  color: black;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#editar-perfil:hover {
+  background: #2dcc85;
+}
+
+/* === MENU LATERAL === */
+#menu-lateral {
+  padding: 15px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro));
+  border: 2px solid white;
+  box-shadow: 0 0 10px var(--sombra);
+  max-height: calc(100vh - 350px);
+  overflow-y: auto;
+  scrollbar-width: auto;
+  scrollbar-color: #008cff #d8d8d8;
+}
+
+/* === SCROLL ESTILO ANOS 2000 === */
+.menu-lateral::-webkit-scrollbar {
+  width: 12px;
+}
+
+.menu-lateral::-webkit-scrollbar-track {
+  background: linear-gradient(180deg, #d8d8d8, #f0f0f0);
+  border: 2px solid #aaa;
+  border-radius: 10px;
+}
+
+.menu-lateral::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #008cff, #004c99);
+  border: 2px solid white;
+  border-radius: 10px;
+}
+
+.menu-lateral::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #00aaff, #005fcc);
+}
+
+#menu-lateral h2 {
+  margin-bottom: 12px;
+}
+
+#menu-lateral ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#menu-lateral li {
+  padding: 12px 0;
+}
+
+#menu-lateral a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* === CONTEÚDO CENTRAL === */
+.content {
+  width: 50%;
+  margin-left: 335px;
+}
+
+textarea {
+  width: 90%;
+  height: 60px;
+  border-radius: 5px;
+  padding: 5px;
+  border: none;
+  resize: none;
+}
+
+/* === BOTÕES GERAIS === */
+button {
+  background: var(--verde);
+  color: black;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #2dcc85;
+}
+
+/* === FEED === */
+#feed {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.postagem {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 19px;
+    margin-right: -15px;
+    text-align: left;
+    position: relative;
+}
+
+.postagem strong {
+    color: #33FF99;
+    font-size: 16px;
+}
+
+.postagem p {
+    margin: 10px 0;
+}
+
+.reacoes {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.reacao {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 5px 8px;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.reacao:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.reacao img {
+    width: 18px;
+    height: 18px;
+}
+
+.comentarios {
+    margin-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 8px;
+}
+
+.comentarios p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* === COLABORAÇÕES GLOBAIS === */
+.global-collab {
+  width: 100%;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* === MAPA === */
+#mapa-mundi {
+  width: 90%;
+  max-width: 480px;
+  height: auto;
+  margin: 0 auto;
+  position: relative;
+  transform: none;
+}
+
+#mapa-mundi img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* === MARCADORES === */
+.marcador {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.marcador .nome-pais {
+  display: none;
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0,0,0,0.7);
+  color: white;
+  padding: 2px 5px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.marcador:hover .nome-pais {
+  display: block;
+}
+
+.marcador:hover {
+  transform: scale(1.2);
+  background-color: yellow;
+}
+
+.marcador.clicked {
+  transform: scale(1.5);
+  background-color: yellow;
+}
+
+/* === CORES DOS MARCADORES === */
+.tecnologia {
+  background-color: var(--cor-tecnologia);
+}
+.medicina_veterinaria {
+  background-color: var(--cor-medicina);
+}
+.arte {
+  background-color: var(--cor-arte);
+}
+.esportes {
+  background-color: var(--cor-esportes);
+}
+
+/* === POPUP === */
+.popup {
+  display: none;
+  position: absolute;
+  background: white;
+  color: black;
+  padding: 10px;
+  border-radius: 5px;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+  width: 200px;
+}
+
+/* === FILTROS === */
+#filtros {
+  margin: 15px 0;
+}
+
+#filtros button {
+  padding: 5px 10px;
+  margin: 5px;
+  border: none;
+  background-color: #eee;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background 0.2s, transform 0.1s;
+}
+
+#filtros button:hover {
+  background-color: #bbb;
+  transform: scale(1.05);
+}
+
+/* === GRUPOS DE DISCUSSÃO === */
+#grupos-discussao {
+  position: relative;
+  right: -10px;
+  top: 90px;
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro));
+  border: 2px solid white;
+  padding: 15px;
+  width: 200px;
+  box-shadow: 0 0 10px var(--sombra);
+  border-radius: 10px;
+}
+
+#grupos-discussao h2 {
+  font-size: 18px;
+  color: white;
+  margin-bottom: 10px;
+}
+
+#grupos-discussao ul {
+  list-style: none;
+  padding: 0;
+}
+
+#grupos-discussao li {
+  margin: 8px 0;
+}
+
+#grupos-discussao a {
+  text-decoration: none;
+  color: var(--azul-escuro);
+  font-weight: bold;
+}
+
+/* === INFO DO PAÍS === */
+#info-pais {
+  position: fixed;
+  width: 250px;
+  background: white;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+  display: none;
+  z-index: 1000;
+}
+
+#info-pais h3 {
+  margin-top: 0;
+}
+
+#info-pais button {
+  display: block;
+  margin-top: 10px;
+  background: var(--azul-escuro);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#info-pais button:hover {
+  background: #0056b3;
+}
+
+/* === RESPONSIVO === */
+@media (max-width: 768px) {
+  main.layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sidebar, .content, .global-collab {
+    width: 90%;
+    margin-bottom: 20px;
+    position: static;
+    transform: none;
+  }
+
+  #grupos-discussao {
+    right: 0;
+    top: 0;
+  }
+}

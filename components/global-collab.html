@@ -1,0 +1,62 @@
+<aside class="global-collab">
+  <h2>Colaborações Globais</h2>
+  <p>Clique em um país para ver projetos ativos:</p>
+
+  <!-- Filtros -->
+  <div id="filtros">
+    <button data-filtro="todos">Todos</button>
+    <button data-filtro="tecnologia">Tecnologia</button>
+    <button data-filtro="medicina_veterinaria">Medicina Veterinária</button>
+    <button data-filtro="arte">Arte</button>
+    <button data-filtro="esportes">Esportes</button>
+  </div>
+
+  <!-- MAPA MUNDI -->
+  <div id="mapa-mundi">
+    <img src="assets/img/globe.png" alt="Mapa-mundi interativo">
+
+    <!-- Marcadores nos países -->
+    <div class="marcador tecnologia" style="top: 37%; left: 48%;" data-pais="Dinamarca">
+      <span class="nome-pais">Dinamarca</span>
+    </div>
+    <div class="marcador medicina_veterinaria" style="top: 44%; left: 55%;" data-pais="Polônia">
+      <span class="nome-pais">Polônia</span>
+    </div>
+    <div class="marcador arte" style="top: 39%; left: 38%;" data-pais="Irlanda">
+      <span class="nome-pais">Irlanda</span>
+    </div>
+    <div class="marcador esportes" style="top: 39%; left: 42%;" data-pais="Inglaterra">
+      <span class="nome-pais">Inglaterra</span>
+    </div>
+    <div class="marcador tecnologia" style="top: 30%; left: 90%;" data-pais="Japão">
+      <span class="nome-pais">Japão</span>
+    </div>
+    <div class="marcador tecnologia" style="top: 30%; left: 40%;" data-pais="Escócia">
+      <span class="nome-pais">Escócia</span>
+    </div>
+    <div class="marcador arte" style="top: 50%; left: 40%;" data-pais="Espanha">
+      <span class="nome-pais">Espanha</span>
+    </div>
+    <div class="marcador tecnologia" style="top: 50%; left: 35%;" data-pais="Portugal">
+      <span class="nome-pais">Portugal</span>
+    </div>
+  </div>
+
+  <!-- Popup -->
+  <div id="info-pais" class="popup">
+    <h3 id="pais-nome"></h3>
+    <p id="pais-info"></p>
+    <button onclick="fecharPopup()">Fechar</button>
+  </div>
+
+  <!-- Grupos de Discussão -->
+  <section id="grupos-discussao">
+    <h3>Grupos de Discussão</h3>
+    <ul>
+      <li><a href="/components/grupos/grupo-tecnologia.html">💻 Tecnologia</a></li>
+      <li><a href="/components/grupos/grupo-veterinaria.html">🩺 Medicina Veterinária</a></li>
+      <li><a href="/components/grupos/grupo-arte.html">🎨 Arte</a></li>
+      <li><a href="/components/grupos/grupo-esportes.html">🏋️ Esportes</a></li>
+    </ul>
+  </section>
+</aside>
