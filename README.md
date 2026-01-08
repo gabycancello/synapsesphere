@@ -42,6 +42,7 @@ Nem todas as conexões estão visíveis.
 
 ## Tecnologias Utilizadas
 <br>
+<br>
 
 - HTML5
 - CSS3
